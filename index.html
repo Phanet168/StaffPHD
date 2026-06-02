@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="km">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ប្រព័ន្ធធ្វើបច្ចុប្បន្នភាពទិន្នន័យបុគ្គលិក</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>ប្រព័ន្ធធ្វើបច្ចុប្បន្នភាពទិន្នន័យបុគ្គលិក</h1>
+        <p>សម្រាប់បុគ្គលិកពិនិត្យ កែប្រែទិន្នន័យរបស់ខ្លួន បញ្ចូលរូបថត និងភ្ជាប់ Telegram ID។</p>
+      </div>
+      <span class="badge">Temporary Website</span>
+    </section>
+
+    <section id="loginCard" class="card">
+      <h2>ចូលប្រព័ន្ធ</h2>
+      <p class="hint">អាចចូលដោយអត្តលេខ + PIN ឬចូលតាម Telegram បន្ទាប់ពីបានភ្ជាប់ជាលើកដំបូង។</p>
+
+      <div class="telegram-box">
+        <h3>ចូលតាម Telegram</h3>
+        <p class="hint">លើកដំបូង សូមចុច Login with Telegram បន្ទាប់មកបញ្ចូលអត្តលេខ + PIN ខាងក្រោម រួចចុច “ភ្ជាប់ Telegram”។ លើកក្រោយអាចចូលតាម Telegram បានភ្លាម។</p>
+        <div id="telegramWidget" class="telegram-widget"></div>
+        <button id="linkTelegramBtn" class="secondary" type="button" disabled>ភ្ជាប់ Telegram ជាមួយអត្តលេខ + PIN</button>
+        <p id="telegramMsg" class="message"></p>
+      </div>
+
+      <div class="divider"><span>ឬចូលដោយអត្តលេខ + PIN</span></div>
+
+      <form id="loginForm" class="grid">
+        <label>
+          អត្តលេខ
+          <input id="staffCode" type="text" placeholder="ឧ. 1680700285" required />
+        </label>
+        <label>
+          PIN
+          <input id="pin" type="password" placeholder="PIN 6 ខ្ទង់" />
+        </label>
+        <label>
+          ថ្ងៃខែឆ្នាំកំណើត
+          <input id="dob" type="date" />
+        </label>
+        <button class="primary" type="submit">ចូលដោយអត្តលេខ + PIN</button>
+      </form>
+      <p id="loginMsg" class="message"></p>
+    </section>
+
+    <section id="profileCard" class="card hidden">
+      <div class="topbar">
+        <div>
+          <h2 id="staffName">ទិន្នន័យបុគ្គលិក</h2>
+          <p id="staffInfo" class="hint"></p>
+        </div>
+        <button id="logoutBtn" class="secondary" type="button">ចាកចេញ</button>
+      </div>
+
+      <div id="readonlyBox" class="readonly-box"></div>
+
+      <form id="updateForm">
+        <h3>ព័ត៌មានអាចកែប្រែបាន</h3>
+        <div id="editableFields" class="grid"></div>
+
+        <h3>រូបថត</h3>
+        <div class="photo-row">
+          <img id="photoPreview" alt="Preview" class="photo-preview hidden" />
+          <label class="file-box">
+            ជ្រើសរើសរូបថតថ្មី
+            <input id="photoInput" type="file" accept="image/*" />
+          </label>
+        </div>
+
+        <button class="primary" type="submit">រក្សាទុកការកែប្រែ</button>
+      </form>
+      <p id="updateMsg" class="message"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
